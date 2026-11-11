@@ -48,7 +48,7 @@ Ausnahmen und Regeln für die Winterlagerung findest du auf den Seiten [Stromver
 
 Der Besitzer entscheidet selbst, wann das Gerät aktualisiert wird und ob die Funktionen einer neuen Version benötigt werden. Ein kontrolliertes Update verringert das Risiko unerwarteter Verhaltensänderungen eines autonomen Systems.
 
-Die Bienenstockwaage kann ohne Telefon als eigenständige Waage und Wetterdatenlogger arbeiten. Die Android-App erweitert die Anzeige-, Imkereitagebuch- und Synchronisierungsfunktionen, ist für die Messungen jedoch nicht erforderlich. Anleitung: [Gerät aktualisieren](../guides/update-device.md).
+Die Bienenstockwaage kann ohne Telefon als eigenständige Waage und Wetterdatenlogger arbeiten. BeeApiary für Android, iPhone und Mac erweitert die Anzeige-, Imkereitagebuch- und Synchronisierungsfunktionen, ist für die Messungen jedoch nicht erforderlich. Die Kanäle hängen von der Plattform ab; siehe [Kompatibilität der Synchronisierung](../system/sync-compatibility.md). Anleitung: [Gerät aktualisieren](../guides/update-device.md).
 
 ## Wie lange werden Messungen gespeichert?
 

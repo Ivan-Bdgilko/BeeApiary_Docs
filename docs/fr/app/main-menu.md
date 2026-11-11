@@ -6,6 +6,7 @@ Ouvrez le menu dans le coin supérieur droit de l'écran principal pour accéder
 
 | Élément de menu | Fonction |
 |---|---|
+| **N?cessite votre attention** | Ouvre la liste des ?l?ments signal?s ou ? v?rifier. Consultez le [d?pannage](../troubleshooting/index.md) si vous avez besoin d?aide. |
 | **Prévisions météorologiques** | Affiche les prévisions météorologiques pour les travaux du rucher. |
 | **Ajouter un appareil ou une ruche** | Ouvre le [choix entre balance, ruche ou données de test](add-device-or-hive/index.md). |
 | **Événements (liste complète)** | Ouvre [événements et notes](events-and-notes.md) pour toutes les ruches. |

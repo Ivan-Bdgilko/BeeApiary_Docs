@@ -6,6 +6,7 @@ Otwórz menu w prawym górnym rogu ekranu głównego, aby uzyskać dostęp do og
 
 | Pozycja menu | Przeznaczenie |
 |---|---|
+| **Wymaga uwagi** | Otwiera list? element?w z ostrze?eniem lub wymagaj?cych sprawdzenia. W razie potrzeby zobacz [rozwi?zywanie problem?w](../troubleshooting/index.md). |
 | **Prognoza pogody** | Pokazuje prognozę pogody dla prac pasiecznych. |
 | **Dodaj urządzenie lub ul** | Otwiera [wybór wagi, ula lub danych testowych](add-device-or-hive/index.md). |
 | **Wydarzenia (pełna lista)** | Otwiera się [wydarzenia i notatki](events-and-notes.md) dla wszystkich uli. |

@@ -5,11 +5,13 @@ description: "GSM, direktes WLAN, das Netzwerk am Bienenstand und Bluetooth für
 
 # Bienenstandüberwachung über GSM, WLAN und Bluetooth { #daten-in-der-app-empfangen }
 
+BeeApiary-Bienenstockwaagen unterstützen WLAN ausschließlich im 2,4-GHz-Band. Wähle die SSID eines 2,4-GHz-Netzwerks: Mit einem reinen 5-GHz-Netzwerk kann sich die Waage nicht verbinden. Die Kanalunterstützung unterscheidet sich zwischen Android, iPhone und Mac; siehe [Kompatibilität der Synchronisierung](sync-compatibility.md).
+
 Zur Bienenstandüberwachung können Daten von der BeeApiary-Bienenstockwaage auf vier Wegen zur App gelangen: über GSM/SMS, eine direkte WLAN-Verbindung, das WLAN-Netzwerk am Bienenstand oder Bluetooth. Die Wahl zwischen lokaler Überwachung und Überwachung aus der Ferne hängt davon ab, wo sich das Telefon befindet und welche Verbindung in der Nähe der Waage verfügbar ist.
 
 | Kanal | Standort des Telefons | Voraussetzungen | So gelangen die Daten zur App |
 |---|---|---|---|
-| [GSM und SMS](gsm-and-sms.md) | Überall mit Mobilfunkempfang | Eine SIM-Karte im Gerät mit einem einfachen SMS-Tarif; SMS-Berechtigung für die App | Die App verarbeitet kompakte SMS automatisch; mobiles Internet ist nicht nötig. [GSM einrichten](../guides/configure-gsm.md) |
+| [GSM und SMS](gsm-and-sms.md) | Überall mit Mobilfunkempfang | Eine SIM-Karte im Gerät mit einem einfachen SMS-Tarif; SMS-Berechtigung für den Import unter Android | Die Waage sendet SMS ohne mobiles Internet. BeeApiary importiert kompakte SMS unter Android; für mobiles Internet gibt es den separaten GPRS-Cloud-Modus. [GSM einrichten](../guides/configure-gsm.md) |
 | [Direkte Verbindung zum Zugangspunkt des Geräts](local-wifi.md#direct-access-point) | In der Nähe des Geräts | Das Gerät mit dem Magnetschlüssel aktivieren und innerhalb des verfügbaren Zeitfensters, gewöhnlich etwa einer Minute, eine Verbindung zu `apiary_net` herstellen; keine SIM oder Internetverbindung nötig | Die App findet das Gerät, fragt nach der Erlaubnis zum Abrufen des Archivs und importiert die Daten nach der Bestätigung. [Archiv herunterladen](../guides/download-archive.md) |
 | [Weiterleitung über das WLAN-Netzwerk am Bienenstand](local-wifi.md#apiary-wifi-routing) | Überall mit Internetzugang | In der Nähe des Geräts muss ein konfiguriertes WLAN-Netzwerk mit Internetzugang verfügbar sein | Die Daten werden automatisch zur App weitergeleitet; eine eigene SIM-Karte für jedes Gerät ist nicht erforderlich. [WLAN einrichten](../guides/configure-wifi-sync.md) |
 | [Bluetooth](bluetooth.md) | In der Nähe, innerhalb der Bluetooth-Reichweite | **BLE info**, BLE-Suche und Hintergrundbetrieb der App sind aktiviert; die Uhrzeit ist synchronisiert; SIM-Karte und Internet sind nicht erforderlich | Die App synchronisiert aktuelle Daten automatisch und kann den verfügbaren Verlauf wiederherstellen. [Bluetooth einrichten](../guides/configure-bluetooth-sync.md) |

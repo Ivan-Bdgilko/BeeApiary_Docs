@@ -6,6 +6,7 @@ Abra o menu no canto superior direito da tela principal para acessar os recursos
 
 | Item de cardápio | Função |
 |---|---|
+| **Precisa de aten??o** | Abre a lista de itens com avisos ou que precisam ser verificados. Consulte a [solu??o de problemas](../troubleshooting/index.md) se precisar de ajuda. |
 | **Previsão do tempo** | Mostra a previsão do tempo para o trabalho do apiário. |
 | **Adicionar dispositivo ou colmeia** | Abre a [escolha entre balança, colmeia ou dados de teste](add-device-or-hive/index.md). |
 | **Eventos (lista completa)** | Abre [eventos e notas](events-and-notes.md) para todas as colmeias. |

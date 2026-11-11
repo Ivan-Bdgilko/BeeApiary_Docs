@@ -1,6 +1,6 @@
 # BeeApiary App
 
-The BeeApiary Android app receives device data, stores it on the phone, and lets you view current values, history, and charts. Data can arrive through GSM, a direct Wi-Fi connection to the device, the apiary Wi-Fi network, or Bluetooth.
+BeeApiary runs on Android, iPhone (iOS), and Mac (macOS). It receives device data, stores it locally, and displays current values, history, and charts. Channel availability depends on the platform; see [synchronization compatibility](../system/sync-compatibility.md).
 
 ![Data channels from the hive to the BeeApiary app](../../assets/en/app/overview/hive-data-channels-overview.png){ .doc-screenshot }
 
@@ -34,8 +34,8 @@ The app is designed for fast and convenient apiary and hive management. Voice in
 
 ### Storage and connectivity
 
-- ⭐ Local storage of all data without server dependency, plus free transfer and synchronization through Google Drive
-- 📶 Data reception through SMS, Wi-Fi, or Bluetooth; the phone must be near the device for direct Wi-Fi and Bluetooth
+- ⭐ Local storage of all data without server dependency, plus transfer and synchronization through Google Drive
+- 📶 Data reception through SMS, GPRS/2G–4G mobile internet, Wi-Fi, or Bluetooth; the phone must be near the device for direct Wi-Fi and Bluetooth
 - 🏠 Full operation both with hive-monitoring devices and independently with notes, events, and hives
 - 🚀 The app is actively developed and continuously improved
 

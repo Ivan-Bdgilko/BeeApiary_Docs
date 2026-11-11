@@ -1,13 +1,13 @@
 # Add BeeApiary Beehive Scales
 
-Add BeeApiary beehive scales to link a hive profile to physical equipment and receive automatic readings. The available data channels and their requirements are described under [Receiving Data in the App](../system/connectivity.md).
+Add BeeApiary beehive scales to link a hive profile to physical equipment and receive automatic readings. See [Receiving Data in the App](../system/connectivity.md) for the available channels and their requirements. Support depends on the platform; see [synchronization compatibility](../system/sync-compatibility.md).
 
 ## Add the Scales
 
 1. Open **Main menu → Add device or hive**.
 2. On the **Devices and hives** screen, tap **Add device**.
 3. Enter a clear name for the hive or beehive scales.
-4. If you plan to receive data via GSM, enter the number of the SIM card installed in the beehive scales.
+4. For SMS synchronization on Android, enter the number of the SIM card installed in the scales. On iPhone, receive measurements in BeeApiary via GPRS/mobile internet (2G–4G), Wi-Fi or Bluetooth.
 
     ![Form for adding BeeApiary beehive scales](../../assets/en/app/add-device/add-scales-form.jpg){ .doc-screenshot }
 

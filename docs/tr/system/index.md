@@ -1,6 +1,6 @@
 # Sistem Nasıl Çalışır?
 
-Sensörler ve uygulamayla birlikte, BeeApiary arı kovanı tartım terazileri bir form oluşturur BeeApiary akıllı arı kovanı Tartım terazileri verileri yerel olarak ölçer ve saklar; BeeApiary Android uygulaması onu alır, saklar ve kullanıcıya sunar.
+BeeApiary tartısı, sensörler ve uygulama birlikte akıllı kovan sistemini oluşturur. Tartı verileri ölçer ve yerel olarak saklar. Android, iPhone (iOS) ve Mac (macOS) uygulaması verileri alır, kaydeder ve görüntüler. Kanalların kullanılabilirliği platforma bağlıdır. [Eşitleme uyumluluğuna](sync-compatibility.md) bakın.
 
 Veriler uygulamaya GSM, cihaza doğrudan Wi-Fi bağlantısı, arı kovanı Wi-Fi ağı üzerinden yönlendirme veya Bluetooth aracılığıyla ulaşabilir. Sistem, temel çalışması için harici bir sunucuya ihtiyaç duymaz ve çevrimiçi aktarma, verileri saklamaz.
 

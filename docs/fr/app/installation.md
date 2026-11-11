@@ -1,5 +1,9 @@
 # Installation de l’application BeeApiary
 
+BeeApiary est disponible sur Android, iPhone (iOS) et Mac (macOS). Les instructions Google Play concernent Android.
+
+La balance envoie aussi des SMS à l’iPhone. BeeApiary sur iPhone n’importe pas automatiquement leurs mesures. Pour synchroniser, utilisez le GPRS/Internet mobile (2G–4G), le Wi-Fi ou le Bluetooth. [Compatibilité des canaux](../system/sync-compatibility.md).
+
 ## Mise en place
 
 !!! note "Autorisations des applications"

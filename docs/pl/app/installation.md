@@ -1,5 +1,9 @@
 # Instalacja aplikacji BeeApiary
 
+BeeApiary jest dostępna na Androida, iPhone’a (iOS) i Maca (macOS). Instrukcja Google Play dotyczy Androida.
+
+Waga wysyła SMS-y również na iPhone’a. BeeApiary na iPhonie nie importuje z nich automatycznie pomiarów. Do synchronizacji użyj GPRS/internetu mobilnego (2G–4G), Wi-Fi lub Bluetooth. [Zgodność kanałów](../system/sync-compatibility.md).
+
 ## Instalacja
 
 !!! note "Uprawnienia aplikacji"

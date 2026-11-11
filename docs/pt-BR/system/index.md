@@ -1,6 +1,6 @@
 # Como funciona o sistema
 
-Juntamente com sensores e o aplicativo, BeeApiary balanças de colmeia formam uma BeeApiary colmeia inteligente. As balanças medem e armazenam dados localmente, enquanto o BeeApiary O aplicativo Android recebe, armazena e apresenta ao usuário.
+As balanças BeeApiary, os sensores e o aplicativo formam um sistema de colmeia inteligente. As balanças medem e armazenam dados localmente, e o aplicativo para Android, iPhone (iOS) e Mac (macOS) os recebe, armazena e exibe. A disponibilidade dos canais depende da plataforma. Veja a [compatibilidade de sincronização](sync-compatibility.md).
 
 Os dados podem chegar ao aplicativo por meio de GSM, conexão Wi-Fi direta ao dispositivo, roteamento pela rede Wi-Fi do apiário ou Bluetooth. O sistema não requer um servidor externo para sua operação principal e a retransmissão online não armazena dados.
 

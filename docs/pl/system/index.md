@@ -1,6 +1,6 @@
 # Jak działa system
 
-Razem z czujnikami i aplikacją, BeeApiary waga do ula, forma a BeeApiary mądry ul. Wagi mierzą i przechowują dane lokalnie, natomiast BeeApiary Aplikacja na Androida odbiera, przechowuje i prezentuje je użytkownikowi.
+Waga BeeApiary, czujniki i aplikacja tworzą inteligentny system ula. Waga mierzy i przechowuje dane lokalnie, a aplikacja na Androida, iPhone’a (iOS) i Maca (macOS) je odbiera, zapisuje i wyświetla. Dostępność kanałów zależy od platformy. Zobacz [zgodność synchronizacji](sync-compatibility.md).
 
 Dane mogą docierać do aplikacji za pośrednictwem sieci GSM, bezpośredniego połączenia Wi-Fi z urządzeniem, routingu poprzez pasieczną sieć Wi-Fi lub Bluetooth. System nie wymaga do swojej podstawowej pracy zewnętrznego serwera, a przekaźnik online nie przechowuje danych.
 

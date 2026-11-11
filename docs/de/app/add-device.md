@@ -1,13 +1,13 @@
 # BeeApiary-Bienenstockwaage hinzufügen
 
-Füge eine BeeApiary-Bienenstockwaage hinzu, um ein Bienenstockprofil mit der physischen Ausrüstung zu verbinden und automatische Messwerte zu empfangen. Die verfügbaren Datenkanäle und ihre Voraussetzungen sind unter [Daten in der App empfangen](../system/connectivity.md) beschrieben.
+Füge eine BeeApiary-Bienenstockwaage hinzu, um ein Bienenstockprofil mit der physischen Ausrüstung zu verbinden und automatische Messwerte zu empfangen. Die verfügbaren Kanäle und Voraussetzungen stehen unter [Daten in der App empfangen](../system/connectivity.md). Die Unterstützung hängt von der Plattform ab; siehe [Kompatibilität der Synchronisierung](../system/sync-compatibility.md).
 
 ## Waage hinzufügen
 
 1. Öffne **Hauptmenü → Gerät oder Bienenstock hinzufügen**.
 2. Tippe auf dem Bildschirm **Geräte und Bienenstöcke** auf **Gerät hinzufügen**.
 3. Gib einen eindeutigen Namen für den Bienenstock oder die Bienenstockwaage ein.
-4. Wenn du Daten über GSM empfangen möchtest, gib die Rufnummer der SIM-Karte ein, die in der Bienenstockwaage eingesetzt ist.
+4. Für die SMS-Synchronisierung auf Android gib die Rufnummer der SIM-Karte in der Waage ein. Auf dem iPhone empfängt BeeApiary Messwerte über GPRS/mobiles Internet (2G–4G), WLAN oder Bluetooth.
 
     ![Formular zum Hinzufügen einer BeeApiary-Bienenstockwaage](../../assets/de/app/add-device/add-scales-form.jpg){ .doc-screenshot }
 

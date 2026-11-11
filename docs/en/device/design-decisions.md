@@ -48,7 +48,7 @@ Exceptions and winter storage rules are described in [Power and Charging](power.
 
 The owner decides when to update the device and whether the features of a new version are needed. A controlled update reduces the risk of unexpected changes in the behavior of an autonomous system.
 
-The hive scales can operate without a phone as self-contained scales and a weather-data logger. The Android app extends the viewing, apiary journal, and synchronization features, but is not required for measurements. Procedure: [Update the Device](../guides/update-device.md).
+The hive scales can operate without a phone as self-contained scales and a weather-data logger. BeeApiary for Android, iPhone, and Mac extends viewing, apiary journal, and synchronization features, but is not required for measurements. Channel availability depends on the platform; see [synchronization compatibility](../system/sync-compatibility.md). Procedure: [Update the Device](../guides/update-device.md).
 
 ## How Long Are Measurements Stored?
 

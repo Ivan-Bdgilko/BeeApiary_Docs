@@ -1,8 +1,8 @@
-# So funktioniert das System
+﻿# So funktioniert das System
 
-Zusammen mit Sensoren und der App bildet die BeeApiary-Bienenstockwaage einen intelligenten BeeApiary-Bienenstock. Die Waage misst und speichert Daten lokal, während die BeeApiary-App für Android sie empfängt, speichert und dem Benutzer anzeigt.
+Die BeeApiary-Waage bildet zusammen mit Sensoren und App ein intelligentes Bienenstocksystem. Die Waage misst und speichert Daten lokal. Die App für Android, iPhone (iOS) und Mac (macOS) empfängt, speichert und zeigt sie an. Welche Kanäle verfügbar sind, hängt von der Plattform ab. Siehe [Kompatibilität von App und Synchronisierung](sync-compatibility.md).
 
-Die Daten können über GSM, eine direkte WLAN-Verbindung zum Gerät, die Weiterleitung über das WLAN-Netzwerk am Bienenstand oder Bluetooth zur App gelangen. Für den grundlegenden Betrieb benötigt das System keinen verpflichtenden externen Server; der Online-Übertragungsdienst speichert keine Daten.
+Daten können die App über GSM, eine direkte WLAN-Verbindung, das WLAN-Netzwerk am Bienenstand oder Bluetooth erreichen. Für den grundlegenden Betrieb ist kein externer Server erforderlich. Der Online-Weiterleitungsdienst speichert keine Daten.
 
 - [Warum BeeApiary so funktioniert](../device/design-decisions.md)
 - [Datenfluss](data-flow.md)
@@ -10,5 +10,5 @@ Die Daten können über GSM, eine direkte WLAN-Verbindung zum Gerät, die Weiter
 - [GSM und SMS](gsm-and-sms.md)
 - [WLAN-Verbindung des Geräts](local-wifi.md)
 - [Zusätzliche Geräteeinstellungen](../device/additional-settings.md)
-- [Datensynchronisierung über Bluetooth](bluetooth.md)
+- [Bluetooth-Synchronisierung](bluetooth.md)
 - [Datenspeicherung](data-storage.md)

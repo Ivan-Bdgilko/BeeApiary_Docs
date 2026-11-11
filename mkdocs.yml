@@ -675,6 +675,7 @@ nav:
       - Чому BeeApiary працює саме так: device/design-decisions.md
       - Дані з вулика: system/data-flow.md
       - Моніторинг пасіки: system/connectivity.md
+      - Сумісність способів синхронізації: system/sync-compatibility.md
       - GSM ваги та SMS: system/gsm-and-sms.md
       - Wi-Fi підключення ваг: system/local-wifi.md
       - Bluetooth-синхронізація: system/bluetooth.md

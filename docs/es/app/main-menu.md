@@ -6,6 +6,7 @@ Abra el menú en la esquina superior derecha de la pantalla principal para acced
 
 | Elemento del menú | Función |
 |---|---|
+| **Requiere atenci?n** | Abre la lista de elementos con avisos o que requieren una comprobaci?n. Consulta [soluci?n de problemas](../troubleshooting/index.md) si necesitas ayuda. |
 | **Previsión del tiempo** | Muestra el pronóstico del tiempo para el trabajo del apiario. |
 | **Agregar dispositivo o colmena** | Abre la [elección entre báscula, colmena o datos de prueba](add-device-or-hive/index.md). |
 | **Eventos (lista completa)** | Abre [eventos y notas](events-and-notes.md) para todas las colmenas. |

@@ -1,6 +1,6 @@
 # BeeApiary-App
 
-Die BeeApiary-App für Android empfängt Gerätedaten, speichert sie auf dem Telefon und ermöglicht die Anzeige aktueller Werte, des Verlaufs und von Diagrammen. Daten können über GSM, eine direkte WLAN-Verbindung zum Gerät, das WLAN-Netzwerk am Bienenstand oder Bluetooth empfangen werden.
+Die BeeApiary-App läuft auf Android, iPhone (iOS) und Mac (macOS). Sie empfängt Gerätedaten, speichert sie lokal und zeigt aktuelle Werte, Verlauf und Diagramme an. Welche Kanäle verfügbar sind, hängt von der Plattform ab; siehe [Kompatibilität der Synchronisierung](../system/sync-compatibility.md).
 
 ![Datenübertragungskanäle vom Bienenstock zur BeeApiary-App](../../assets/de/app/overview/hive-data-channels-overview.png){ .doc-screenshot }
 
@@ -34,8 +34,8 @@ Die App wurde für die schnelle und bequeme Verwaltung von Bienenständen und Bi
 
 ### Speicherung und Verbindung
 
-- ⭐ Lokale Speicherung aller Daten ohne Serverabhängigkeit sowie kostenlose Übertragung und Synchronisierung über Google Drive
-- 📶 Datenempfang über SMS, WLAN oder Bluetooth; bei direktem WLAN und Bluetooth muss sich das Telefon in der Nähe des Geräts befinden
+- ⭐ Lokale Speicherung aller Daten ohne Serverabhängigkeit sowie Übertragung und Synchronisierung über Google Drive
+- 📶 Datenempfang über SMS, mobiles Internet mit GPRS/2G–4G, WLAN oder Bluetooth; bei direktem WLAN und Bluetooth muss sich das Telefon in der Nähe des Geräts befinden
 - 🏠 Vollständiger Betrieb sowohl mit Geräten zur Bienenstocküberwachung als auch unabhängig mit Notizen, Ereignissen und Bienenstöcken
 - 🚀 Die App wird aktiv weiterentwickelt und kontinuierlich verbessert
 

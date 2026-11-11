@@ -1,5 +1,9 @@
 # BeeApiary uygulamasını yükleme
 
+BeeApiary Android, iPhone (iOS) ve Mac (macOS) için kullanılabilir. Google Play talimatları Android içindir.
+
+Tartı iPhone’a da SMS gönderir ancak iPhone’daki BeeApiary ölçümleri mesajlardan otomatik olarak içe aktaramaz. Eşitlemek için GPRS/mobil internet (2G–4G), Wi-Fi veya Bluetooth kullanın. [Kanal uyumluluğu](../system/sync-compatibility.md).
+
 ## Kurulum
 
 !!! note "Uygulama izinleri"

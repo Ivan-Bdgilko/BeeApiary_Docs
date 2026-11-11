@@ -7,6 +7,8 @@ description: "How BeeApiary measures, stores and transfers hive data to your pho
 
 BeeApiary hive monitoring covers measurement, local storage and data transmission to the app. The steps below show the path from a measurement on the device to current readings, history and charts on your phone.
 
+The app is available on Android, iPhone and Mac. Channel support differs by platform; see [synchronization compatibility](sync-compatibility.md).
+
 1. At the start of each hour, the BeeApiary hive scales take the configured measurements.
 2. The result is saved to the local microSD archive when the card is available.
 3. The device makes the data available through the configured channel:

@@ -5,11 +5,13 @@ description: "Compare GSM, direct Wi-Fi, the apiary network and Bluetooth for re
 
 # Apiary Monitoring Through GSM, Wi-Fi and Bluetooth { #receiving-data-in-the-app }
 
+BeeApiary hive scales support Wi-Fi exclusively in the 2.4 GHz band. Select a 2.4 GHz network SSID: the scales cannot connect to a 5 GHz-only network. Channel support differs on Android, iPhone, and Mac; see [synchronization compatibility](sync-compatibility.md).
+
 For apiary monitoring, data from the BeeApiary beehive scales can reach the app in four ways: through GSM/SMS, a direct Wi-Fi connection, the apiary Wi-Fi network or Bluetooth. The choice between local and remote monitoring depends on the phone’s location and the connection available near the scales.
 
 | Channel | Phone location | Requirements | How data reaches the app |
 |---|---|---|---|
-| [GSM and SMS](gsm-and-sms.md) | Anywhere with mobile coverage | A SIM card in the device with a basic SMS plan; SMS permission for the app | The app automatically processes compact SMS; mobile Internet is not needed. [Set up GSM](../guides/configure-gsm.md) |
+| [GSM and SMS](gsm-and-sms.md) | Anywhere with mobile coverage | A SIM card in the device with a basic SMS plan; SMS permission for Android import | The scales send SMS without mobile internet. BeeApiary imports compact SMS on Android; mobile internet uses the separate GPRS cloud mode. [Set up GSM](../guides/configure-gsm.md) |
 | [Direct connection to the device access point](local-wifi.md#direct-access-point) | Near the device | Activate the device with the magnetic key and connect to `apiary_net` within the available interval, usually about one minute; no SIM or Internet needed | The app finds the device, asks for permission to retrieve the archive, and imports the data after confirmation. [Download archive](../guides/download-archive.md) |
 | [Routing through the apiary Wi-Fi network](local-wifi.md#apiary-wifi-routing) | Anywhere with Internet access | A configured Wi-Fi network with Internet access must be available near the device | Data is routed to the app automatically; a separate SIM card for every device is not required. [Set up Wi-Fi](../guides/configure-wifi-sync.md) |
 | [Bluetooth](bluetooth.md) | Nearby, within Bluetooth range | **BLE info**, BLE scanning, and app background operation are enabled; the time is synchronized; no SIM card or Internet is required | The app automatically synchronizes current data and can restore available history. [Set up Bluetooth](../guides/configure-bluetooth-sync.md) |

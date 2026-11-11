@@ -1,6 +1,6 @@
 # Cómo funciona el sistema
 
-Junto con los sensores y la aplicación, BeeApiary básculas de colmena forman una BeeApiary colmena inteligente. Las básculas miden y almacenan datos localmente, mientras que la BeeApiary La aplicación de Android la recibe, la almacena y la presenta al usuario.
+Las básculas BeeApiary, los sensores y la aplicación forman un sistema de colmena inteligente. Las básculas miden y almacenan los datos localmente. La aplicación para Android, iPhone (iOS) y Mac (macOS) los recibe, guarda y muestra. La disponibilidad de los canales depende de la plataforma. Consulta la [compatibilidad de sincronización](sync-compatibility.md).
 
 Los datos pueden llegar a la aplicación a través de GSM, una conexión Wi-Fi directa al dispositivo, enrutamiento a través de la red Wi-Fi del apiario o Bluetooth. El sistema no requiere un servidor externo para su funcionamiento principal y la retransmisión en línea no almacena datos.
 

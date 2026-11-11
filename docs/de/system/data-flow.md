@@ -7,6 +7,8 @@ description: "So misst, speichert und überträgt BeeApiary Daten aus dem Bienen
 
 Die Bienenstocküberwachung mit BeeApiary umfasst Messung, lokale Speicherung und Datenübertragung an die App. Die folgenden Schritte zeigen den Weg von der Messung am Gerät zu aktuellen Werten, dem Verlauf und den Diagrammen auf dem Telefon.
 
+Die App ist für Android, iPhone und Mac verfügbar. Die Unterstützung der Kanäle hängt von der Plattform ab; siehe [Kompatibilität der Synchronisierung](sync-compatibility.md).
+
 1. Zu Beginn jeder Stunde führt die BeeApiary-Bienenstockwaage die konfigurierten Messungen durch.
 2. Das Ergebnis wird im lokalen microSD-Archiv gespeichert, sofern die Karte verfügbar ist.
 3. Das Gerät stellt die Daten über den konfigurierten Kanal bereit:

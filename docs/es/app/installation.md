@@ -1,5 +1,9 @@
 # Instalación de la aplicación BeeApiary
 
+BeeApiary está disponible para Android, iPhone (iOS) y Mac (macOS). Las instrucciones de Google Play corresponden a Android.
+
+Las básculas envían SMS también al iPhone. BeeApiary en iPhone no importa automáticamente sus mediciones. Para sincronizar, utiliza GPRS/Internet móvil (2G–4G), Wi-Fi o Bluetooth. [Compatibilidad de los canales](../system/sync-compatibility.md).
+
 ## Instalación
 
 !!! note "Permisos de aplicaciones"
