@@ -7,10 +7,9 @@ description: "BeeApiary balanças de pesagem de colmeias e monitoramento de api�
 
 BeeApiary combina balanças para colmeias e um sistema de monitoramento do apiário com suporte a GSM, Wi-Fi e Bluetooth. Junto com os sensores e o aplicativo, as balanças ajudam a acompanhar o estado das colmeias, analisar mudanças e manter um diário tanto no apiário quanto remotamente. O aplicativo também pode ser usado separadamente, sem balanças.
 
-!!! note "Modelos de balanças disponíveis para compra"
-    - [Encomendar ou comprar: balanças básicas para colmeias com GSM, Wi-Fi e Bluetooth](https://www.olx.ua/d/obyavlenie/vagi-paschn-apiary-scales-vesy-pasechnye-vesy-gsm-wi-fi-dlya-paseki-IDUTO1F.html)
-    - [Encomendar ou comprar: balanças para colmeias com GSM, Wi-Fi e Bluetooth, suporte e sensor aprimorado (com um “pluszinho”)](https://apkua.com/ru/agroboard/i-535929/vesy-pasechnye-vesy-gsm-wi-fi-dlya-paseki "O “pluszinho” é a base de apoio em forma de cruz")
-    - [Modelos e opções adicionais das balanças BeeApiary](device/additional-options.md)
+<div id="kit-price-calculator" class="kit-price-calculator" data-kit-whatsapp="https://wa.me/380996285006" hidden></div>
+
+[Modelos e opções adicionais das balanças BeeApiary](device/additional-options.md)
 
 ## Primeiros passos
 

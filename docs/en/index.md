@@ -7,10 +7,9 @@ description: "BeeApiary beehive scales and apiary monitoring: local and remote d
 
 BeeApiary combines beehive scales and an apiary monitoring system with GSM, Wi-Fi and Bluetooth support. Together with sensors and the app, the hive scales help you monitor hive conditions, study changes and keep a journal both at the apiary and remotely. The app can also be used on its own, without scales.
 
-!!! note "Scale models available for purchase"
-    - [Order or buy: basic beehive scales with GSM, Wi-Fi and Bluetooth](https://www.olx.ua/d/obyavlenie/vagi-paschn-apiary-scales-vesy-pasechnye-vesy-gsm-wi-fi-dlya-paseki-IDUTO1F.html)
-    - [Order or buy: beehive scales with GSM, Wi-Fi and Bluetooth, a support and an improved sensor (“little plus” model)](https://apkua.com/ru/agroboard/i-535929/vesy-pasechnye-vesy-gsm-wi-fi-dlya-paseki "The “little plus” is the cross-shaped support")
-    - [BeeApiary Beehive Scale Models and Additional Options](device/additional-options.md)
+<div id="kit-price-calculator" class="kit-price-calculator" data-kit-whatsapp="https://wa.me/380996285006" hidden></div>
+
+[BeeApiary Beehive Scale Models and Additional Options](device/additional-options.md)
 
 ## Getting started
 

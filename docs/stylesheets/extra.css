@@ -123,28 +123,33 @@
   word-break: break-word;
 }
 
-.md-typeset .battery-calculator {
+.md-typeset :is(.battery-calculator, .kit-price-calculator) {
+  /* Main and secondary button colors from the BeeApiary Android theme. */
+  --calculator-button-primary: #ffc000;
+  --calculator-button-secondary: #ffffea;
+  --calculator-button-text: #07011b;
   margin: 1.5em 0;
   padding: 1em;
   border: 1px solid var(--md-default-fg-color--lightest);
   border-radius: 0.8em;
 }
 
-.md-typeset .battery-calculator h3 { margin-top: 0; text-align: center; }
+.md-typeset :is(.battery-calculator, .kit-price-calculator) h3 { margin-top: 0; text-align: center; }
 .battery-calculator__summary strong { font-size: 1.2em; }
 .battery-calculator__results {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
   gap: 1rem;
 }
-.battery-calculator label { display: block; font-weight: 600; margin: 0.8em 0 0.3em; }
+:is(.battery-calculator, .kit-price-calculator) label { display: block; font-weight: 600; margin: 0.8em 0 0.3em; }
 .battery-calculator label[hidden] { display: none; }
 .battery-calculator__choice { margin: 1em 0; padding: 0; border: 0; min-width: 0; }
 .battery-calculator__choice legend { font-weight: 600; }
 .battery-calculator__segments { display: flex; flex-wrap: wrap; gap: 0.25em; margin-top: 0.35em; }
-.battery-calculator .battery-calculator__segments label { position: relative; flex: 1 1 2.8rem; margin: 0; cursor: pointer; }
+:is(.battery-calculator, .kit-price-calculator) .battery-calculator__segments label { position: relative; flex: 1 1 2.8rem; margin: 0; cursor: pointer; }
 .battery-calculator__segments input { position: absolute; width: 1px; height: 1px; opacity: 0; }
-.battery-calculator__segments span {
+.battery-calculator__segments span,
+.md-typeset .calculator-action {
   display: block;
   padding: 0.45em 0.2em;
   border: 1px solid var(--md-default-fg-color--lightest);
@@ -152,11 +157,155 @@
   text-align: center;
   background: var(--md-default-fg-color--lightest);
 }
-.battery-calculator__segments input:checked + span { border-color: var(--md-primary-fg-color); background: var(--md-primary-fg-color); color: var(--md-primary-bg-color); }
-.battery-calculator__segments input:focus-visible + span { outline: 2px solid var(--md-accent-fg-color); outline-offset: 2px; }
+
+.md-typeset .calculator-action {
+  min-height: 44px;
+  padding-inline: 0.9em;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.battery-calculator__segments input:checked + span,
+.md-typeset .calculator-action--primary,
+.md-typeset .calculator-action--primary:hover {
+  border-color: var(--calculator-button-primary);
+  background: var(--calculator-button-primary);
+  color: var(--calculator-button-text);
+}
+
+.md-typeset .calculator-action--secondary {
+  border-color: var(--calculator-button-primary);
+  background: var(--calculator-button-secondary);
+  color: var(--calculator-button-text);
+}
+
+.md-typeset .calculator-action:hover { filter: brightness(0.96); }
+
+.battery-calculator__segments input:focus-visible + span,
+.calculator-action:focus-visible,
+.kit-order-dialog__close:focus-visible {
+  outline: 2px solid var(--md-default-fg-color);
+  outline-offset: 2px;
+}
 .battery-calculator__results { margin-top: 1.2em; padding-top: 1em; border-top: 1px solid var(--md-default-fg-color--lightest); }
 .battery-calculator__results span { display: block; }
-.battery-calculator p { font-size: 0.85em; }
+:is(.battery-calculator, .kit-price-calculator) p { font-size: 0.85em; }
+
+.kit-price-calculator {
+  container-type: inline-size;
+  scroll-margin-top: 3.5rem;
+}
+
+.kit-price-calculator .battery-calculator__segments {
+  display: grid;
+}
+
+.kit-price-calculator__pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.kit-price-calculator__options { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+@container (max-width: 500px) {
+  .kit-price-calculator__options { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+.kit-price-calculator .battery-calculator__segments label {
+  display: flex;
+  flex-direction: column;
+}
+
+.kit-price-calculator .battery-calculator__segments span {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 44px;
+  padding-inline: 0.45em;
+}
+
+.md-typeset .kit-price-calculator__photo {
+  display: block;
+  width: 100%;
+  height: clamp(72px, 16vw, 118px);
+  object-fit: contain;
+  margin-bottom: 0.35em;
+}
+
+.kit-price-calculator__total {
+  display: block;
+  margin-top: 1.2em;
+  padding-top: 1em;
+  border-top: 1px solid var(--md-default-fg-color--lightest);
+  text-align: center;
+}
+
+.kit-price-calculator__total small {
+  display: block;
+  color: var(--md-default-fg-color--light);
+}
+
+.kit-price-calculator__source {
+  color: var(--md-default-fg-color--light);
+}
+
+.kit-price-calculator__order {
+  width: 100%;
+}
+
+.md-typeset .kit-order-dialog {
+  position: fixed;
+  inset: 0;
+  width: min(24rem, calc(100% - 1.5rem));
+  max-height: calc(100% - 1.5rem);
+  margin: auto;
+  padding: 1.2em;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.8em;
+  color: var(--md-default-fg-color);
+  background: var(--md-default-bg-color);
+  text-align: center;
+}
+
+.kit-order-dialog::backdrop { background: rgb(0 0 0 / 55%); }
+.kit-price-calculator .kit-order-dialog h3 { margin-inline: 2.2rem; }
+
+.kit-order-dialog__close {
+  position: absolute;
+  inset: 0.4rem 0.4rem auto auto;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  font-size: 1.5em;
+  cursor: pointer;
+}
+
+.kit-order-dialog__close:is(:hover, :focus-visible) {
+  background: var(--md-default-fg-color--lightest);
+}
+
+.md-typeset .kit-order-dialog__qr {
+  width: min(100%, 320px);
+  margin: 0 auto 0.5em;
+  image-rendering: pixelated;
+}
+
+.kit-order-dialog__actions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
+  gap: 0.45em;
+}
+
+.kit-order-dialog__actions .calculator-action {
+  display: grid;
+  place-items: center;
+}
+
+.kit-order-dialog [data-kit-copy-status]:empty { margin: 0; }
+.kit-order-dialog textarea:not([hidden]) {
+  width: 100%;
+  padding: 0.6em;
+  border: 1px solid var(--md-default-fg-color--light);
+  font: inherit;
+  resize: vertical;
+}
 
 .cloud-delete-confirmation {
   max-width: min(100%, 22rem);

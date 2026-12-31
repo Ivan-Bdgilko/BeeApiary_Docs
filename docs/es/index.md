@@ -7,10 +7,9 @@ description: "BeeApiary básculas de colmena y monitoreo de apiarios: acceso loc
 
 BeeApiary combina balanzas para colmenas y un sistema de monitorización del apiario compatible con GSM, Wi-Fi y Bluetooth. Junto con los sensores y la aplicación, las balanzas permiten observar el estado de las colmenas, estudiar los cambios y llevar un diario tanto en el apiario como a distancia. La aplicación también se puede utilizar por separado, sin balanzas.
 
-!!! note "Modelos de básculas disponibles para comprar"
-    - [Encargar o comprar: básculas básicas para colmenas con GSM, Wi-Fi y Bluetooth](https://www.olx.ua/d/obyavlenie/vagi-paschn-apiary-scales-vesy-pasechnye-vesy-gsm-wi-fi-dlya-paseki-IDUTO1F.html)
-    - [Encargar o comprar: básculas para colmenas con GSM, Wi-Fi y Bluetooth, soporte y sensor mejorado (con «plusito»)](https://apkua.com/ru/agroboard/i-535929/vesy-pasechnye-vesy-gsm-wi-fi-dlya-paseki "El «plusito» es el soporte en forma de cruz")
-    - [Modelos y opciones adicionales de las básculas BeeApiary](device/additional-options.md)
+<div id="kit-price-calculator" class="kit-price-calculator" data-kit-whatsapp="https://wa.me/380996285006" hidden></div>
+
+[Modelos y opciones adicionales de las básculas BeeApiary](device/additional-options.md)
 
 ## Empezando
 

@@ -7,10 +7,9 @@ description: "BeeApiary wagi ula i monitoring pasieki: lokalny i zdalny dostęp 
 
 BeeApiary łączy wagi pasieczne z systemem monitorowania pasieki obsługującym GSM, Wi-Fi i Bluetooth. Wagi wraz z czujnikami i aplikacją pomagają obserwować stan uli, analizować zmiany i prowadzić dziennik zarówno bezpośrednio w pasiece, jak i zdalnie. Aplikacji można też używać samodzielnie, bez wag.
 
-!!! note "Modele wag dostępne do zakupu"
-    - [Zamów lub kup: podstawowe wagi pasieczne GSM Wi-Fi Bluetooth](https://www.olx.ua/d/obyavlenie/vagi-paschn-apiary-scales-vesy-pasechnye-vesy-gsm-wi-fi-dlya-paseki-IDUTO1F.html)
-    - [Zamów lub kup: wagi pasieczne GSM Wi-Fi Bluetooth z podstawą i ulepszonym czujnikiem (z „plusikiem”)](https://apkua.com/ru/agroboard/i-535929/vesy-pasechnye-vesy-gsm-wi-fi-dlya-paseki "„Plusik” to podstawa w kształcie krzyża")
-    - [Modele i opcje dodatkowe wag pasiecznych BeeApiary](device/additional-options.md)
+<div id="kit-price-calculator" class="kit-price-calculator" data-kit-whatsapp="https://wa.me/380996285006" hidden></div>
+
+[Modele i opcje dodatkowe wag pasiecznych BeeApiary](device/additional-options.md)
 
 ## Rozpoczęcie
 

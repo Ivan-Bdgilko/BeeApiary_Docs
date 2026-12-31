@@ -616,6 +616,7 @@ extra_css:
 
 extra_javascript:
   - javascripts/battery-calculator.js
+  - javascripts/kit-price-calculator.js
 
 extra:
   analytics:

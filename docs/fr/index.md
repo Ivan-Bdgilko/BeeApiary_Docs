@@ -7,10 +7,9 @@ description: "BeeApiary balances de ruche et surveillance du rucher : accès aux
 
 BeeApiary associe des balances de ruche à un système de suivi du rucher compatible avec GSM, Wi-Fi et Bluetooth. Avec les capteurs et l’application, les balances permettent de suivre l’état des ruches, d’étudier les changements et de tenir un journal au rucher comme à distance. L’application peut aussi être utilisée seule, sans balance.
 
-!!! note "Modèles de balances disponibles à l'achat"
-    - [Commander ou acheter : balances de base pour ruches avec GSM, Wi-Fi et Bluetooth](https://www.olx.ua/d/obyavlenie/vagi-paschn-apiary-scales-vesy-pasechnye-vesy-gsm-wi-fi-dlya-paseki-IDUTO1F.html)
-    - [Commander ou acheter : balances pour ruches avec GSM, Wi-Fi et Bluetooth, support et capteur amélioré (avec un « petit plus »)](https://apkua.com/ru/agroboard/i-535929/vesy-pasechnye-vesy-gsm-wi-fi-dlya-paseki "Le « petit plus » désigne le support en forme de croix")
-    - [Modèles et options supplémentaires des balances BeeApiary](device/additional-options.md)
+<div id="kit-price-calculator" class="kit-price-calculator" data-kit-whatsapp="https://wa.me/380996285006" hidden></div>
+
+[Modèles et options supplémentaires des balances BeeApiary](device/additional-options.md)
 
 ## Commencer
 

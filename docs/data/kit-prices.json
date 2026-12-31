@@ -1,0 +1,22 @@
+{
+  "models": {
+    "basic": {
+      "uah": 5800,
+      "checkedOn": "2026-12-31",
+      "url": "https://www.olx.ua/d/obyavlenie/vagi-paschn-apiary-scales-vesy-pasechnye-vesy-gsm-wi-fi-dlya-paseki-IDUTO1F.html"
+    },
+    "improved": {
+      "uah": 8800,
+      "checkedOn": "2026-12-31",
+      "url": "https://www.olx.ua/d/uk/obyavlenie/vesy-pasechnye-vesy-gsm-wi-fi-dlya-paseki-IDZ7kfw.html"
+    }
+  },
+  "usdRate": {
+    "uahPerUsd": 45.2258,
+    "date": "2026-12-31"
+  },
+  "eurRate": {
+    "uahPerEur": 47.9788,
+    "date": "2026-12-31"
+  }
+}

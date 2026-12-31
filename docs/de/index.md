@@ -7,10 +7,9 @@ description: "BeeApiary-Bienenstockwaage und Bienenstandüberwachung: lokaler un
 
 BeeApiary verbindet eine Bienenstockwaage mit einem System zur Bienenstandüberwachung und unterstützt GSM, WLAN und Bluetooth. Zusammen mit Sensoren und der App hilft die Waage, den Zustand der Bienenstöcke zu beobachten, Veränderungen zu untersuchen und sowohl am Bienenstand als auch aus der Ferne ein Journal zu führen. Die App lässt sich auch eigenständig ohne Waage verwenden.
 
-!!! note "Erhältliche Waagenmodelle"
-    - [Bestellen oder kaufen: Basis-Bienenstockwaage mit GSM, Wi-Fi und Bluetooth](https://www.olx.ua/d/obyavlenie/vagi-paschn-apiary-scales-vesy-pasechnye-vesy-gsm-wi-fi-dlya-paseki-IDUTO1F.html)
-    - [Bestellen oder kaufen: Bienenstockwaage mit GSM, Wi-Fi und Bluetooth, Untergestell und verbessertem Sensor (mit „kleinem Plus“)](https://apkua.com/ru/agroboard/i-535929/vesy-pasechnye-vesy-gsm-wi-fi-dlya-paseki "Das „kleine Plus“ ist das kreuzförmige Untergestell")
-    - [Modelle und Zusatzausstattung der BeeApiary-Bienenstockwaage](device/additional-options.md)
+<div id="kit-price-calculator" class="kit-price-calculator" data-kit-whatsapp="https://wa.me/380996285006" hidden></div>
+
+[Modelle und Zusatzausstattung der BeeApiary-Bienenstockwaage](device/additional-options.md)
 
 ## Erste Schritte
 

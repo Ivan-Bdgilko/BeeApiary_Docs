@@ -7,10 +7,9 @@ description: "BeeApiary arı kovanı tartım terazileri ve arı kovanı izleme: 
 
 BeeApiary, GSM, Wi-Fi ve Bluetooth desteğine sahip kovan tartıları ve arılık izleme sistemini bir araya getirir. Tartılar, sensörler ve uygulama birlikte kovanların durumunu izlemeye, değişiklikleri incelemeye ve hem arılıkta hem de uzaktan günlük tutmaya yardımcı olur. Uygulama tartılar olmadan da tek başına kullanılabilir.
 
-!!! note "Satın alınabilen tartı modelleri"
-    - [Sipariş verin veya satın alın: GSM, Wi-Fi ve Bluetooth özellikli temel kovan tartıları](https://www.olx.ua/d/obyavlenie/vagi-paschn-apiary-scales-vesy-pasechnye-vesy-gsm-wi-fi-dlya-paseki-IDUTO1F.html)
-    - [Sipariş verin veya satın alın: GSM, Wi-Fi ve Bluetooth özellikli, destekli ve geliştirilmiş sensörlü kovan tartıları (“minik artı”lı)](https://apkua.com/ru/agroboard/i-535929/vesy-pasechnye-vesy-gsm-wi-fi-dlya-paseki "“Minik artı”, artı şeklindeki destek tabanıdır")
-    - [BeeApiary Kovan Tartısı Modelleri ve Ek Seçenekler](device/additional-options.md)
+<div id="kit-price-calculator" class="kit-price-calculator" data-kit-whatsapp="https://wa.me/380996285006" hidden></div>
+
+[BeeApiary Kovan Tartısı Modelleri ve Ek Seçenekler](device/additional-options.md)
 
 ## Başlarken
 

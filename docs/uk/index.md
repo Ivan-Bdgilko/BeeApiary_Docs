@@ -8,10 +8,9 @@ translation_status: translated
 
 BeeApiary — пасічні ваги та система моніторингу пасіки з підтримкою GSM, Wi-Fi і Bluetooth. Ваги для вулика разом із датчиками та застосунком допомагають стежити за станом вуликів, досліджувати зміни й вести журнал як безпосередньо на пасіці, так і віддалено. Застосунок також можна використовувати окремо, без ваг.
 
-!!! note "Моделі ваг, які можна придбати"
-    - [Замовити або купити: пасічні ваги GSM Wi-Fi Bluetooth базові](https://www.olx.ua/d/obyavlenie/vagi-paschn-apiary-scales-vesy-pasechnye-vesy-gsm-wi-fi-dlya-paseki-IDUTO1F.html)
-    - [Замовити або купити: пасічні ваги GSM Wi-Fi Bluetooth з опорою та покращеним датчиком (з плюсіком)](https://apkua.com/ru/agroboard/i-535929/vesy-pasechnye-vesy-gsm-wi-fi-dlya-paseki "Плюсік — опорна хрестовина")
-    - [Моделі та додаткові опції пасічних ваг BeeApiary](device/additional-options.md)
+<div id="kit-price-calculator" class="kit-price-calculator" data-kit-whatsapp="https://wa.me/380996285006" hidden></div>
+
+[Моделі та додаткові опції пасічних ваг BeeApiary](device/additional-options.md)
 
 ## З чого почати
 
